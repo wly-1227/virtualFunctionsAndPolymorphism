@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="virtualFunctionsAndPolymorphism/virtualFunctionsAndPolymorphism.vcxproj" Id="d5613e60-a8fc-4cbb-8050-5c41ab7fb8c3" />
+</Solution>
